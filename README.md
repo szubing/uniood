@@ -48,6 +48,18 @@ We thank [CLIP cross-model](https://github.com/linzhiqiu/cross_modal_adaptation)
 If this repository helps you, please kindly cite the following bibtext:
 
 ```
+@article{dengExploringUniversalDomain2025,
+  title = {Exploring Universal Domain Adaptation with CLIP Models: A Calibration Method},
+  shorttitle = {Exploring Universal Domain Adaptation with CLIP Models},
+  author = {Deng, Bin},
+  year = 2025,
+  month = dec,
+  journal = {Entropy},
+  volume = {27},
+  number = {12},
+  pages = {1213}
+}
+
 @misc{deng2023universal,
       title={Universal Domain Adaptation from Foundation Models: A Baseline Study}, 
       author={Bin Deng and Kui Jia},
