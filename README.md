@@ -59,7 +59,9 @@ If this repository helps you, please kindly cite the following bibtext:
   number = {12},
   pages = {1213}
 }
+```
 
+```
 @misc{deng2023universal,
       title={Universal Domain Adaptation from Foundation Models: A Baseline Study}, 
       author={Bin Deng and Kui Jia},
